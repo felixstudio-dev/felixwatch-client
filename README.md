@@ -1,5 +1,3 @@
-# Felix Watch Client — source preview candidate
-
 This is an unreleased source preview for review. No supported package, public
 installation command, operational provisioning endpoint or production readiness
 is claimed. Do not supply real credentials to the offline preparation tools.
@@ -66,3 +64,5 @@ checks is not installation, FAC integration, lifecycle or physical acceptance.
 See [release process](RELEASE_PROCESS.md), [compatibility](COMPATIBILITY.md),
 [versioning](VERSIONING.md), [support](SUPPORT_POLICY.md),
 [security](SECURITY.md) and [changelog](CHANGELOG.md).
+
+**Approval policy:** [Política de Aprovação Direta](APPROVAL_POLICY.md) governs all PRs and issues.
